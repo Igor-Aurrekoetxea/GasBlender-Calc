@@ -1,0 +1,5 @@
+GAS BLENDER — prototipo 0.2
+
+Sube el contenido de este ZIP a la raíz de un repositorio propio (por ejemplo gas-blender) de GitHub Pages. Activa Settings > Pages > Deploy from a branch > main > /(root). Abre la URL HTTPS; instala desde Edge/Chrome en Windows o Añadir a pantalla de inicio en Safari iPhone. Tras cargar con conexión, verifica la disponibilidad sin conexión. El identificador y caché son exclusivos de Gas Blender.
+
+Prototipo educativo sin validación operativa. Gas ideal o Peng–Robinson con interacciones binarias nulas, 20 °C fijos para carga. Aproxima la presión manométrica como absoluta para cálculos de botella. No es una instrucción de carga ni herramienta de planificación validada.
